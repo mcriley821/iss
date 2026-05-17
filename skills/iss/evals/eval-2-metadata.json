@@ -1,0 +1,19 @@
+{
+  "eval_id": 2,
+  "eval_name": "list-and-close-workflow",
+  "prompt": "What's open right now? And close number 2, we finished that.",
+  "assertions": [
+    {
+      "name": "runs_iss_list",
+      "description": "Claude runs `iss list` to show open issues"
+    },
+    {
+      "name": "runs_iss_close",
+      "description": "Claude runs `iss close 2` to close that issue"
+    },
+    {
+      "name": "confirms_closure",
+      "description": "Claude confirms that issue #2 is now closed"
+    }
+  ]
+}

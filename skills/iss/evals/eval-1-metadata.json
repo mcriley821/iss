@@ -1,0 +1,19 @@
+{
+  "eval_id": 1,
+  "eval_name": "create-issue-from-conversation",
+  "prompt": "We just found a bug where closing an issue doesn't update the display immediately. Can you log that?",
+  "assertions": [
+    {
+      "name": "invokes_iss_new",
+      "description": "Claude runs `iss new` with a title describing the bug"
+    },
+    {
+      "name": "uses_bug_tag",
+      "description": "Claude includes `--tag bug` in the iss new command"
+    },
+    {
+      "name": "reports_issue_id",
+      "description": "Claude reports back the created issue ID to the user"
+    }
+  ]
+}

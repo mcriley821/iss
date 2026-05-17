@@ -1,0 +1,19 @@
+[package]
+name = "iss"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "iss"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.102"
+chrono = { version = "0.4.44", features = ["serde"] }
+clap = { version = "4.6.1", features = ["color", "help", "suggestions", "derive", "usage"] }
+colored = "3.1.1"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+
+[dev-dependencies]
+tempfile = "3.10"

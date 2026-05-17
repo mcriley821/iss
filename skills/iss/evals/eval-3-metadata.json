@@ -1,0 +1,19 @@
+{
+  "eval_id": 3,
+  "eval_name": "tag-and-search",
+  "prompt": "Tag issue 1 as priority-high and find all issues related to auth.",
+  "assertions": [
+    {
+      "name": "runs_iss_tag",
+      "description": "Claude runs `iss tag 1 priority-high` to add the tag"
+    },
+    {
+      "name": "runs_iss_search",
+      "description": "Claude runs `iss search \"auth\"` to find related issues"
+    },
+    {
+      "name": "reports_search_results",
+      "description": "Claude reports which issues were found by the search"
+    }
+  ]
+}

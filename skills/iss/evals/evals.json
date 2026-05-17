@@ -1,0 +1,23 @@
+{
+  "skill_name": "iss",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We just found a bug where closing an issue doesn't update the display immediately. Can you log that?",
+      "expected_output": "Claude runs `iss new --title \"Closing issue doesn't update display\" --desc \"Display doesn't refresh immediately after closing\" --tag bug` (or similar), confirms the issue was created with an ID, and reports back that the bug has been logged.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "What's open right now? And close number 2, we finished that.",
+      "expected_output": "Claude runs `iss list` to show open issues, then runs `iss close 2` to close that issue. Reports the list and confirms issue #2 is now closed.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Tag issue 1 as priority-high and find all issues related to auth.",
+      "expected_output": "Claude runs `iss tag 1 priority-high` and `iss search \"auth\"`. Reports which issues match the auth search.",
+      "files": []
+    }
+  ]
+}
